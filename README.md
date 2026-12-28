@@ -16,5 +16,5 @@ A structured collection of scientific computing and numerical analysis implement
 
 > ## Tools & Environment
 
-1. **MATLAB Syntax** 
+1. **MATLAB** 
 2. **GNU Octave** 
