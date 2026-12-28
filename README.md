@@ -16,5 +16,5 @@ A structured collection of scientific computing and numerical analysis implement
 
 > ## Tools & Environment
 
-1. **MATLAB Syntax** (Numerical computing, matrix manipulation, and scientific plotting)
-2. **GNU Octave** (Executed via Google Colab using the `%%octave` cell magic)
+1. **MATLAB Syntax** 
+2. **GNU Octave** 
