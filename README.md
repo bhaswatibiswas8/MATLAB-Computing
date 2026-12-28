@@ -1,6 +1,6 @@
 # MATLAB Computing
 
-### Author : Bhaswati Biswas
+> ### Author : Bhaswati Biswas
 
 A structured collection of scientific computing and numerical analysis implementations focusing on array and matrix operations, logical branching, data visualization, and stellar spectral analysis using MATLAB syntax.
 
@@ -14,7 +14,7 @@ A structured collection of scientific computing and numerical analysis implement
    - **Stellar Spectral Analysis** : Processing simulated stellar spectra matrices to detect minimum intensity dips and identify Hydrogen-alpha ($H\alpha$) wavelengths.
 
 
-## Tools & Environment
+> ## Tools & Environment
 
 1. **MATLAB Syntax** (Numerical computing, matrix manipulation, and scientific plotting)
 2. **GNU Octave** (Executed via Google Colab using the `%%octave` cell magic)
